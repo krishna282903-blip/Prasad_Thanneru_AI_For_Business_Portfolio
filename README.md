@@ -1,6 +1,8 @@
 # Prasad_Thanneru_AI_For_Business_Portfolio
 Applied AI Solutions for Business and Technology<br>
+
 Prasad Thanneru<br>
+
 Reflection section<br>
 Throughout this course, I gained a better understanding of artificial intelligence and machine learning concepts and their applications in business and technology. Each module helped me understand different machine learning techniques, including classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks, and natural language processing.
 
