@@ -11,7 +11,8 @@ I developed practical skills in Python programming, data preprocessing, data vis
 
 These projects prepared me for real-world machine learning tasks by helping me understand how to analyze datasets, select appropriate algorithms, solve problems, and evaluate model performance. The knowledge gained throughout this course will help me apply AI solutions to business challenges and support data-driven decision-making.
 
-AI Statement
+AI Statement<br>
+
 Throughout this course, I used Generative AI tools such as Claude and Gemini to help me understand complex machine learning concepts, troubleshoot coding errors, understand Python code, and clarify technical explanations. Generative AI also supported my learning by providing guidance on implementing machine learning algorithms and interpreting results. It served as a supplementary learning resource throughout the projects.
 
 Projects completed in this course:<br>
